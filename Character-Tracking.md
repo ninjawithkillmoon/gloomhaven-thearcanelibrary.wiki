@@ -17,6 +17,7 @@ Starting to work on the character tracking page. [Issue #5](/ninjawithkillmoon/g
 * Items : list of purchased items
 * Notes : long string
 * Battle Goal checks: int 
+* Ability Cards Unlocked : list of cards
 * Perks : list of perks achieved
 
 ### Character Displayed Info
